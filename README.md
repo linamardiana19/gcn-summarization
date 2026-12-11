@@ -328,3 +328,10 @@ The README provides representative commands; the detailed documentation records 
 - Jing et al. (2021). *Multi-GraS: Multi-Graph Summarization*. EMNLP.
 - Banarescu et al. (2013). *Abstract Meaning Representation for Sembanking*. LAW.
 - Cai and Knight (2013). *Smatch: an Evaluation Metric for Semantic Feature Structures*. ACL.
+
+
+## 13. License
+
+This repository is intended for non-commercial research purposes only. Commercial use is prohibited without prior written permission.
+
+See the LICENSE file for details.
