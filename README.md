@@ -335,3 +335,8 @@ The README provides representative commands; the detailed documentation records 
 This repository is intended for non-commercial research purposes only. Commercial use is prohibited without prior written permission.
 
 See the LICENSE file for details.
+
+## 14. Research Team
+
+- Masayu Leylia Khodra — Research Supervisor, Institut Teknologi Bandung (ITB).
+- Lina Mardiana — Research Implementation and Experimental Development.
